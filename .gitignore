@@ -1,0 +1,48 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment and dependency files
+.env
+.Life3.0_TTS/
+Life3.0_TTS/
+*.log
+
+# VSCode and IDE settings
+.vscode/
+.idea/
+
+# Model checkpoints and configs
+OpenVoice/checkpoints_v2/
+OpenVoiceV2/checkpoints_v2/
+OpenVoice/configs/*.json
+OpenVoiceV2/configs/*.json
+
+# Audio data and outputs
+outputs/
+my_voice_samples/
+data/
+*.wav
+*.mp3
+*.flac
+notebooks/processed
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Git metadata
+*.orig
+*.rej
+
+# OS-specific
+.DS_Store
+Thumbs.db
